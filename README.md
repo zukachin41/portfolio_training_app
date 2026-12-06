@@ -4,10 +4,11 @@
 ## アプリ概要
 Next.jsとSupabaseを用いた、選手と指導者が練習・体調・食事写真を共有できる記録アプリです。
 
-##サイトイメージ
+## サイトイメージ
+選手ログイン後の画面です。
 ![アプリ画面](https://github.com/zukachin41/portfolio_training_app/blob/d86d7767dc7c2d45cdd841124707a5f77ede118f/docs/trainingapp_calendar.png?raw=true)
 
-##サイトURL
+## サイトURL
 https://training-app-delta-wine.vercel.app/login
 
 ## 設計ドキュメント
