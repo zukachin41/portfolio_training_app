@@ -2,9 +2,13 @@
 陸上競技者向けトレーニング記録アプリ
 
 ## アプリ概要
-Next.jsとSupabaseを用いたトレーニング記録・共有アプリです。
+Next.jsとSupabaseを用いた、選手と指導者が練習・体調・食事写真を共有できる記録アプリです。
 
+##サイトイメージ
+![アプリ画面](https://github.com/zukachin41/portfolio_training_app/blob/d86d7767dc7c2d45cdd841124707a5f77ede118f/docs/trainingapp_calendar.png?raw=true)
 
+##サイトURL
+https://training-app-delta-wine.vercel.app/login
 
 ## 設計ドキュメント
 [要件定義・基本設計・詳細設計の一覧_Googleスプレッドシート](https://docs.google.com/spreadsheets/d/1KxtfCEfAfx7U3z1XSebaiFD6EfPbKNDJLRLvw0jmpE0/edit?usp=sharing)
