@@ -12,11 +12,11 @@ Next.jsとSupabaseを用いた、選手と指導者が練習・体調・食事�
 https://training-app-delta-wine.vercel.app/login
 
 ## 使用技術
-　- フロントエンド：Next.js
-　- バックエンド：Next.js
-　- データベース：Supabase
-　- バージョン管理：Git、GitHub
-　- テスト・デバッグ：DevTools
+  - フロントエンド：Next.js
+  - バックエンド：Next.js
+  - データベース：Supabase
+  - バージョン管理：Git、GitHub
+  - テスト・デバッグ：DevTools
   - CI/CD：GitHub Actions（ESLint）
 
 ## 設計ドキュメント
