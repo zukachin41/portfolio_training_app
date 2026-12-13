@@ -40,10 +40,10 @@ https://training-app-delta-wine.vercel.app/login
 
 ## 備考
 [ESLintの実行結果_GitHub Actions](https://github.com/zukachin41/training-app/actions)
-　- 活用した生成AIとその用途
- 　　- ChatGPT：要件定義、設計、各種リサーチ
-  　 - v0、Bolt：アプリのモック作成
-  　 - GitHub Copilot Chat：ローカル環境でのコード修正相談
+  - 活用した生成AIとその用途
+    - ChatGPT：要件定義、設計、各種リサーチ
+    - v0、Bolt：アプリのモック作成
+    - GitHub Copilot Chat：ローカル環境でのコード修正相談
 
 
 
